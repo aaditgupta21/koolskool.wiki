@@ -1,3 +1,5 @@
+Primary idea is that ASB would be able to use this website and students would be able to view what ASB has planned for the school
+
 1. Homepage: brief gallery of images from all parts of the website, carousel
 2. Page for different categories of images by different authors
 3. Make your own image using shapes
