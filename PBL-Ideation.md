@@ -10,3 +10,9 @@ Primary idea is that ASB would be able to use this website and students would be
 8. Random image generator
 9. Submission of club registration / volunteer hours
 10. Weather API for football games / ASB event
+
+
+
+### Wireframes
+Main Front Page
+![image](https://user-images.githubusercontent.com/89166946/157985254-de79b143-57d3-4bad-9690-ad51bc84bc83.png)
