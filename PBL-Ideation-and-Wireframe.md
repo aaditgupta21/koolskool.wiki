@@ -16,3 +16,7 @@ Primary idea is that ASB would be able to use this website and students would be
 ### Wireframes
 Main Front Page
 ![image](https://user-images.githubusercontent.com/89166946/157985254-de79b143-57d3-4bad-9690-ad51bc84bc83.png)
+
+Event Page
+![image](https://user-images.githubusercontent.com/89166946/157987445-f83015d4-eabe-49f7-b98d-6d55adb5d959.png)
+
