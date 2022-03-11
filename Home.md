@@ -1,1 +1,1 @@
-Welcome to the Fotography wiki!
+Welcome to the koolskool wiki!
