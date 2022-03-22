@@ -1,13 +1,13 @@
-Primary idea is that ASB would be able to use this website and students would be able to view what ASB has planned for the school
+Primary idea is that Speech and debate would be able to use this website and club members would be able to access information, fill club hours, and assist with the overall speech and debate process
 
-1. Homepage: brief gallery of images from all parts of the website, carousel
+1. Homepage: brief gallery of images from different speech and debate events, carousel
 2. Page for different categories of images by different authors
-3. Make your own image using shapes
-4. Database - yearbook ordering site
-5. Database - event listings
-6. Calendar for events
-7. Find clubs page
-8. Random image generator
+3. Create an hours page where club members can record their hours
+4. Database - merch ordering site
+5. Database - event listing for speech and debate events, sortable by type of debate
+6. Calendar for events(school related, not comp)
+7. Learn speech and debate page
+8. Random debate quote
 9. Submission of club registration / volunteer hours
 10. Weather API for football games / ASB event
 
