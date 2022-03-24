@@ -14,3 +14,9 @@ Primary idea is that SAD would be able to use this website and students would be
  - Event images
  - Submission of club registration / volunteer hours
  - Snack listing
+
+
+## Wireframes 
+
+### Main Page
+![image](https://user-images.githubusercontent.com/89166946/160015572-242cb777-0c9e-4378-8215-9dae1f3b1d4f.png)
