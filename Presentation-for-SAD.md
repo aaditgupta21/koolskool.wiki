@@ -12,6 +12,8 @@ Primary idea is that SAD would be able to use this website and students would be
  - Calendar for events
  - Find clubs page
  - Event images
+
+Feedback Form: https://forms.gle/c7drJj2gv8n848426
  - Submission of club registration / volunteer hours
  - Snack listing
 
