@@ -11,7 +11,7 @@ Primary idea is that SAD would be able to use this website and students would be
  - Database - event listings
  - Calendar for events
  - Event images
- - Sdmin Login
+ - Admin Login
     - add events, edit events
     - Club members see more features on the website
  - Submission of club registration / volunteer hours
