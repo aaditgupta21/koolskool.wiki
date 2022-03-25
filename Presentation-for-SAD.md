@@ -10,8 +10,10 @@ Primary idea is that SAD would be able to use this website and students would be
  - Database - merch ordering
  - Database - event listings
  - Calendar for events
- - Find clubs page
  - Event images
+ - Sdmin Login
+    - add events, edit events
+    - Club members see more features on the website
 
 Feedback Form: https://forms.gle/c7drJj2gv8n848426
  - Submission of club registration / volunteer hours
