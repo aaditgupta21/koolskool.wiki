@@ -15,6 +15,22 @@ Primary idea is that SAD would be able to use this website and students would be
  - Submission of club registration / volunteer hours
  - Snack listing
 
+## Deployment
+
+- We will be using a cloud machine to deploy our website.
+- Always remember to install packages from requirements.txt
+- Deploy the website every day to keep it updated.
+- All pushing policies are listed above.
+
+### How to Deploy?
+
+- SSH into the server `ssh -I "koolskool.pem" ubuntu@ec2-server-link`
+- Run: cd ~/koolskool
+- Run: git pull
+- Restart the Nginx Service, `sudo systemctl restart nginx`
+- Restart the homesite.service `sudo systemctl restart homesite.service`
+- Make sure to always deploy at 10 pm each day.
+
 
 ## Wireframes 
 
