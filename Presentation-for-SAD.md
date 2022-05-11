@@ -20,7 +20,7 @@ Primary idea is that SAD would be able to use this website and students would be
 ### Requirements:
 These are the requirements that Mr. Devlin requests:
 - A calendar that features the various Speech and Debate Events
-- A way in which students can sign up for an event online, in other words, demonstrate their interest
+- A way in which students can sign up for an event online, in other words, demonstrate their interest - crud
 - A special, authorized access for the coach and verified students to add events
 - A way in which students can add who their judges are and which one can attend the event, each student pairing must provide one judge
 - Information neatly presented the various events
