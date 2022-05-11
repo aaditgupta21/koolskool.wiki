@@ -14,8 +14,22 @@ Primary idea is that SAD would be able to use this website and students would be
  - Admin Login
     - add events, edit events
     - Club members see more features on the website
- - Submission of club registration / volunteer hours
+ - Submission of club registration/volunteer hours
  - Snack listing
+
+### Requirements:
+These are the requirements that Mr. Devlin requests:
+- A calendar that features the various Speech and Debate Events
+- A way in which students can sign up for an event online, in other words, demonstrate their interest
+- A special, authorized access for the coach and verified students to add events
+- A way in which students can add who their judges are and which one can attend the event, each student pairing must provide one judge
+- Information neatly presented the various events
+- A gallery of nice pictures of our team that can serve as advertisements fo next years generations
+- A way in which to send/save virtual club notes each practice. For all to see. Can be added by top leadership + secretary
+- Make sure practices can be added and removed from the calendar in emergencies and also displays specifical drills/oopurtunities
+- Add a way in which the teacher can easily message all students from the webstie.
+- Customizability with a person's account.
+
 
 
 Feedback Form: https://forms.gle/c7drJj2gv8n848426
