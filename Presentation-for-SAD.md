@@ -50,8 +50,3 @@ Feedback Form: https://forms.gle/c7drJj2gv8n848426
 - Restart the homesite.service `sudo systemctl restart homesite.service`
 - Make sure to always deploy at 10 pm each day.
 
-
-## Wireframes 
-
-### Main Page
-![image](https://user-images.githubusercontent.com/89166946/160015572-242cb777-0c9e-4378-8215-9dae1f3b1d4f.png)
